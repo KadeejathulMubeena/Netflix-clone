@@ -1,0 +1,47 @@
+.row{
+    margin-left: 20px;
+    color: #fff;
+
+}
+
+.posters{
+    display: flex;
+    padding: 20px;
+    overflow-x: scroll;
+    overflow-y: hidden;
+}
+.posters::-webkit-scrollbar {
+    display: none;
+  }
+
+.poster{
+    max-height: 250px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.poster:hover{
+    transform: scale(1.03);
+}
+
+.smallPoster{
+    max-height: 150px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.smallPoster:hover{
+    transform: scale(1.03);
+}
+
+.error-message {
+    color: red;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+
+  .loading-message {
+    color: blue;
+    font-weight: bold;
+    margin-top: 10px;
+  }
